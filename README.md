@@ -78,6 +78,14 @@ docker run -d -p 8080:80 --name mi-sitio mi-sitio-web
 
 Tu sitio estará disponible en `http://localhost:8080`
 
+### Personalizar el puerto
+
+Para cambiar el puerto en Docker, modifica el comando `run` (ejemplo con puerto 3000):
+
+```bash
+docker run -d -p 3000:80 --name mi-sitio mi-sitio-web
+```
+
 ### Detener el contenedor
 
 ```bash
@@ -102,26 +110,7 @@ docker rm mi-sitio
 3. **Agregar contenido**: Edita las secciones en `index.html`
 4. **Cambiar fuentes**: Modifica la propiedad `font-family` en `body` de `styles.css`
 
-## 🔧 Desarrollo
 
-### Agregar más archivos estáticos
-
-Si necesitas agregar más archivos (imágenes, fuentes, etc.):
-
-1. Colócalos en la raíz del proyecto
-2. Actualiza el `Dockerfile` para copiarlos:
-```dockerfile
-COPY assets/ /usr/share/nginx/html/assets/
-```
-3. Referéncialos en tu HTML/CSS
-
-### Personalizar el puerto
-
-Para cambiar el puerto en Docker, modifica el comando `run`:
-
-```bash
-docker run -d -p 3000:80 --name mi-sitio mi-sitio-web
-```
 
 ## 📄 Licencia
 
